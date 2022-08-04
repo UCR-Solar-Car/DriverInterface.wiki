@@ -1,6 +1,6 @@
 Run the following command to obtain a local copy of this repository! This only needs to happen once! 
 ```
-git clone https://github.com/UCR-Solar-Car/Driver-Interface-2022.git
+git clone https://github.com/UCR-Solar-Car/DriverInterface.git
 ``` 
 
 Check out the [issues](https://github.com/UCR-Solar-Car/Driver-Interface-2022/issues) tab to see current thats that need to be worked on! 
